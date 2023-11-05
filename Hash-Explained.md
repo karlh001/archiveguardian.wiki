@@ -1,0 +1,5 @@
+## Hash Explained
+
+The object (such as picture file, video file, document) is put through a mathematical formula to return a unique code for each object. It's unlikely two different objects will contain the same code. This is why it's a great method to check objects have not been changed. For example, if bit rot occurs, a single bit may change from a 1 to a 0 or vice versa which may not make much difference to a text file, but completely change a picture or damage a video.  
+
+AG used SHA-256 algorithm to generate hashes. For example the word "ArchiveGuardian" run through SHA-256 will become: 5ed67e6e88e9641c9660f6398c66410e0c9042a6a7e20eb831cd55ab97779a8d. If I change the n to a m ("ArchiveGuardiam") the hash changes drastically to: fdc1c8b8ca1ff406180c2315f4c3c200e83fd0d1ac960ad5580ff46a65678679 
