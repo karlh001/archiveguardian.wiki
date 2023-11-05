@@ -1,6 +1,6 @@
 # Run ArchiveGuardian with python3
 
-This package, located **py/ag.pyc** is a complied python script of ArchiveGuardian. If the complied version of AG does not work on your system, this is the next best method to enjoy the benefits of running AG.
+This package, named **ag.pyc**, is a complied python script of AG. If the complied version of AG does not work on your system, this is the next best method to enjoy the benefits of running AG.
 
 To use this package, you need to run it through python.
 
