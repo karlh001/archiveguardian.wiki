@@ -7,3 +7,15 @@ To use this package, you need to run it through python.
 `python3 /path/to/file/ag.pyc -d /path/dir`
 
 This should work on any system with python3 installed. 
+
+## Dependencies
+
+Python3 modules used to create this script:
+
+* os
+* sys
+* hashlib
+* json
+* getopt
+* datetime
+* pathlib
