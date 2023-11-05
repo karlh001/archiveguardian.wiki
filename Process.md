@@ -5,3 +5,47 @@ AG will check every object in the directory structure and, if no hash file prese
 The object is opened 64MB increments to preserve RAM should you try to hash a 5 GB file.  
 
 AG will not attempt to hash zero byte objects. Minimum file object is 1 byte and no theoretical maximum size. AG has been tested on object sizes up to 5 GB. 
+
+## On Missing Hash Files
+
+If the hash file is not present, AG has no idea whether it existed. In this case, a new hash of the object is created and a new hash file procedued. 
+
+## On Failed Hashes
+
+If the object hash no longer matches the hash file, there may have been corruption. When running AG, a message will be printed to terminal
+
+`Failed Hash: /path/to/bad/file.jpg`
+
+AG does not restore bad files, so you will need to restore from backup. Many failed hashes may be indication of failing storage media.
+
+## On Missing Objects
+
+--Dir/
+    Picture1.jpg
+    Picture1.jpg.aghash0
+    Picture2.jpg.aghash0
+
+As showen above, 'Picture2.jpg' is missing yet the hash file remains. In this case, AG will print an error:
+
+`File Missing: /dir/Picture2.jpg`
+
+You should then restore missing object from backup.
+
+## Hash file
+
+The hash file, with extension agfile0 is written in the JSON format. I have done this so that you can use other tools to interact with it should you desire. 
+
+{"Program_Name": "ArchiveGuard", "Link": "https://karlhunter.co.uk/ag", "Hash_Ver": 1.1, "File_Path": "/path/to/picture.jpg", "File_Size": 137896, "ts": 1699122276.237267, "Alg": "sha256", "Hash": "d426a80bb8ac93feb8158085bdaep9b47d8fga49c2f4b4haf68a7f77d2458b01"}
+
+* Program_Name: Name of this application
+* Link: Link to main website should you lose the tool
+* Hash_Ver: Version of AG hash was generated
+* File_Path: Full path to object
+* File_Size: Total size of the object in bytes (object hashed not hash file)
+* ts: Timestamp hash file was created
+* Alg: Algorithm used
+* Hash: Object hash output
+
+## SHA-256
+
+AG uses SHA-256 to hash the file. At present, you cannot change this. 
