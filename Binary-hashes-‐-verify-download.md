@@ -8,3 +8,4 @@
 
 **ag.pyc** 8db54915ec433e050c1c5b46c6b61d75ecff6510ddc4c0c068c8b7a31bab4df7
 
+**ag_compatible** 55756f6f1a4080378ab7bd35ca1e6a6cdda52b9de104879be9b7119d9821df40
