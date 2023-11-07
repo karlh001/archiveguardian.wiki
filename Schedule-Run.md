@@ -14,4 +14,4 @@ The above example will run at 1am every day and output to log file ~/Documents/a
 
 ## Windows
 
-Use Task Scheduler. Click here for instructions on how to create a schedule. Remember to add "-d /path" within the "add arguements" section. 
+Use Task Scheduler. [Click here](https://karlhunter.co.uk/Journal/2023/02/06.html) for instructions on how to create a schedule. Remember to add "-d /path" within the "add arguements" section. 
