@@ -9,7 +9,6 @@ Read [installation](https://github.com/karlh001/archiveguardian/wiki/Install-and
 * [ag File](https://github.com/karlh001/archiveguardian/wiki/ag-File)
 * [AG on Windows](https://github.com/karlh001/archiveguardian/wiki/AG-on-Windows)
 * [ag.py File](https://github.com/karlh001/archiveguardian/wiki/ag.py-File)
-* [ag_compatible File](https://github.com/karlh001/archiveguardian/wiki/ag_compatible-File)
 * [aghash0 Extension](https://github.com/karlh001/archiveguardian/wiki/aghash0-Extension)
 * [Binary hashes ‐ verify download](https://github.com/karlh001/archiveguardian/wiki/Binary-hashes-%E2%80%90-verify-download)
 * [Errors](https://github.com/karlh001/archiveguardian/wiki/Errors)
