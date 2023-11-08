@@ -1,6 +1,6 @@
 ## Installation 
 
-Download and unpack the archive. Copy 'ag' to your user bin for easy use on the command line. 
+Download and unpack the archive. Copy 'ag' to your usr bin for easy use on the command line. 
 
 > sudo cp ag /usr/bin/ag
 
