@@ -11,6 +11,7 @@ Read [installation](https://github.com/karlh001/archiveguardian/wiki/Install-and
 * [ag.py File](https://github.com/karlh001/archiveguardian/wiki/ag.py-File)
 * [aghash0 Extension](https://github.com/karlh001/archiveguardian/wiki/aghash0-Extension)
 * [Binary hashes ‐ verify download](https://github.com/karlh001/archiveguardian/wiki/Binary-hashes-%E2%80%90-verify-download)
+* [Build Source to Binary](https://github.com/karlh001/archiveguardian/wiki/Build-Source-to-Binary)
 * [Errors](https://github.com/karlh001/archiveguardian/wiki/Errors)
 * [Failed Hash](https://github.com/karlh001/archiveguardian/wiki/Failed-Hash)
 * [Hash Explained](https://github.com/karlh001/archiveguardian/wiki/Hash-Explained)
