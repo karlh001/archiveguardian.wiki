@@ -1,8 +1,16 @@
-Welcome to the AG wiki
+# Welcome to the AG wiki
 Thanks for stopping by and taking an interest.
 
-New to the tool
+## New to the tool
 Read [installation](https://github.com/karlh001/archiveguardian/wiki/Install-and-Run) first.
+
+## Quick Start
+
+Download "ag" file, make executable, run file:
+
+> ./ag -d /path/to/dir/
+
+## Contents 
 
 * [Home](https://github.com/karlh001/archiveguardian/wiki)
 * [About](https://github.com/karlh001/archiveguardian/wiki/About)
