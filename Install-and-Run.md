@@ -17,7 +17,7 @@ If you see an output it works.
 > ArchiveGuardian version 1.2
 > Please choose a directory option. -d /path/to/files/
 
-_If not_, make sure you are in the same directory. If you are unable to run ag on your system, and have python3 installed (most Linux OS do), try running [ag.py](https://github.com/karlh001/archiveguardian/wiki/ag.py) source file. You will need to interrupt using python first:
+_If not_, make sure you are in the same directory. If you are unable to run ag on your system, and have python3 installed (most Linux OS do), try running [ag.py](https://github.com/karlh001/archiveguardian/wiki/ag.py-File) source file. You will need to interrupt using python first:
 
 > python3 ag.py -d /path/to/files/ 
 
