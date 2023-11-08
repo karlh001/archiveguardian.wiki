@@ -1,11 +1,15 @@
 # Hashes
 
+## Version 1.2
+
+1388d70c08d144acc57180c44549e7d61b48ea5c857e510e05faef5169c873fe **ag**
+
+1e052153217d96faf950c7b78e9bbd3fe9226af025d0db03dc0d0ee5162a814c **ag_win.exe**
+
+
 ## Version 1.1
 
 **ag.exe** e21fd7d1829bea730c73b25d683ccbd5de1493dfc77af04c7eba9a3de0e7bbbb
 
 **ag** 762a24ce059f6295a06f566512fcd2e097451ec1e27b2f41da539aa1b43d0856
 
-**ag.pyc** 8db54915ec433e050c1c5b46c6b61d75ecff6510ddc4c0c068c8b7a31bab4df7
-
-**ag_compatible** 55756f6f1a4080378ab7bd35ca1e6a6cdda52b9de104879be9b7119d9821df40
